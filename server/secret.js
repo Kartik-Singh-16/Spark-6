@@ -1,0 +1,1 @@
+export const GENAI = "AIzaSyDUnFptJrx_nV48IitoI6Kb16ROaV4KoLI"

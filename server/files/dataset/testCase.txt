@@ -1,0 +1,4 @@
+Step1: Navigate to Demand Planner > 6. Consensus > Demand Assumptions > DA - Sales & Mktg 
+Step2: From Global filters, for Item scope at L2 level select "Wiser", select All members for rest of the dimensions except Version and Time.
+Step3: Click on chain link besides DA visible as per step 3. 
+Step4: Input the Values(Enter the forecast values for the first month -> 1000) in the Sales 

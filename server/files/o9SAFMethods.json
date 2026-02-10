@@ -1,0 +1,1893 @@
+{
+    "table": [
+        {
+            "functionName": "checkMeasureNameUnderDataTab",
+            "function": "void checkMeasureNameUnderDataTab(String tabName, String[] Values)",
+            "description": "This method is used to check measure names under Pivot layout config under Data tab",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "tabName",
+                    "type": "String"
+                },
+                {
+                    "name": "Values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "clearDropDownCell",
+            "function": "void clearDropDownCell(int rowIndex, int columnIndex)",
+            "description": "This method is used to clear the dropdown cell of any value",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "clearMainColumnFilter",
+            "function": "void clearMainColumnFilter(String columnName)",
+            "description": "This method is used to click on Clear Filter from Filter dropdown of main column",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "clearPivotFilter",
+            "function": "void clearPivotFilter()",
+            "description": "This method is used to click on Clear Pivot Filters under Filter dropdown of Table",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clearSubColumnFilter",
+            "function": "void clearSubColumnFilter(String mainColumnName, String subColumnName)",
+            "description": "This method is used to click on Clear Filter from Filter dropdown of subcolumn",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "mainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subColumnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "clickLayout",
+            "function": "void clickLayout()",
+            "description": "This method is used to click on Layout button of a pivot.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickOnActionButtonInToolbar",
+            "function": "void clickOnActionButtonInToolbar(String dataTooltip)",
+            "description": "Deprecated.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "dataTooltip",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "clickOnLinkIconInActions",
+            "function": "void clickOnLinkIconInActions(int rowIndex)",
+            "description": "This method is used to click on link icon in Actions column in Pivot Table",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "clickOnNavigationIcon",
+            "function": "void clickOnNavigationIcon(int rowIndex, int columnIndex)",
+            "description": "This method is used to click on navigation icon in Pivot Table",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "clickOnNavigationIconInActions",
+            "function": "void clickOnNavigationIconInActions(int rowIndex)",
+            "description": "This method is used to click on navigation icon in Pivot Table",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "collapseCellWithNestedMeasures",
+            "function": "void collapseCellWithNestedMeasures(int rowIndex, int columnIndex)",
+            "description": "This method is used to collapse a cell with nested measures",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "collapseExtraColumns",
+            "function": "void collapseExtraColumns(int columnIndex)",
+            "description": "This method is used to collapse extra columns of a column",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "convertLayoutToNested",
+            "function": "void convertLayoutToNested()",
+            "description": "This method is used to convert the pivot Row sort layout to nested format.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "convertLayoutToTabular",
+            "function": "void convertLayoutToTabular()",
+            "description": "This method is used to convert the pivot Row sort layout to tabular format.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "copyCellAndPasteToEntireColumn",
+            "function": "void copyCellAndPasteToEntireColumn(int rowIndex, int columnIndex)",
+            "description": "This method is used to Copy and Paste values in entire column from specified row number.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "copyCellAndPasteToEntireRow",
+            "function": "void copyCellAndPasteToEntireRow(int rowIndex, int columnIndex)",
+            "description": "This method is used to Copy and Paste values in entire row from specified cell.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "disableSubTotalForColumns",
+            "function": "void disableSubTotalForColumns(String[] columns)",
+            "description": "This method is used to disable Subtotal attribute for Column members of pivot.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columns",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "disableSubTotalForRows",
+            "function": "void disableSubTotalForRows(String[] rows)",
+            "description": "This method is used to disable Subtotal attribute for Row members of pivot.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rows",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "downloadAndCompareCSV",
+            "function": "void downloadAndCompareCSV(String packageName, String fileName)",
+            "description": "This method is used to download and compare CSV files.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "packageName",
+                    "type": "String"
+                },
+                {
+                    "name": "fileName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "downloadAndCompareCSVWithoutAssert",
+            "function": "void downloadAndCompareCSVWithoutAssert(String packageName, String fileName)",
+            "description": "This method is used to download and compare CSV files without Assertion",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "packageName",
+                    "type": "String"
+                },
+                {
+                    "name": "fileName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "downloadAndCompareExcel",
+            "function": "void downloadAndCompareExcel(String packageName, String fileName)",
+            "description": "This method is used to download and compare Excel files.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "packageName",
+                    "type": "String"
+                },
+                {
+                    "name": "fileName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "downloadAndCompareExcelWithoutAssert",
+            "function": "void downloadAndCompareExcelWithoutAssert(String packageName, String fileName)",
+            "description": "This method is used to download and compare Excel files without Assertion",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "packageName",
+                    "type": "String"
+                },
+                {
+                    "name": "fileName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "downloadCSV",
+            "function": "String downloadCSV()",
+            "description": "This method is used to download the CSV file from table component.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "enableSubTotalForColumns",
+            "function": "void enableSubTotalForColumns(String[] columns)",
+            "description": "This method is used to enable Subtotal attribute for Column members of pivot.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columns",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "enableSubTotalForRows",
+            "function": "void enableSubTotalForRows(String[] rows)",
+            "description": "This method is used to enable Subtotal attribute for Row members of pivot.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rows",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "enterValueInCell",
+            "function": "void enterValueInCell(String value, int rowIndex, int columnIndex)",
+            "description": "This method is used to enter value in specified editable cell in Pivot Table.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                },
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "expandCellWithNestedMeasures",
+            "function": "void expandCellWithNestedMeasures(int rowIndex, int columnIndex)",
+            "description": "This method is used to expand a cell with nested measures",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "expandExtraColumns",
+            "function": "void expandExtraColumns(int columnIndex)",
+            "description": "This method is used to expand extra columns of a column",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "getActionButton",
+            "function": "UIWebElements.ActionButton getActionButton(String dataTooltip)",
+            "description": "This method is used to access Action button methods via getter",
+            "returnType": "UIWebElements.ActionButton",
+            "arguments": [
+                {
+                    "name": "dataTooltip",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getAllRowIndexsByTitleValues",
+            "function": "int[] getAllRowIndexsByTitleValues(String[] rowTitleValues)",
+            "description": "This method is used get row numbers for all similar values(displayed as title in DOM) present in a table.",
+            "returnType": "int[]",
+            "arguments": [
+                {
+                    "name": "rowTitleValues",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "getCheckBox",
+            "function": "UIWebElements.CheckBox getCheckBox(int rowIndex, int columnIndex)",
+            "description": "This method is used to get the checkbox component",
+            "returnType": "UIWebElements.CheckBox",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "getColumnFilterValues",
+            "function": "String[] getColumnFilterValues(int columnIndex)",
+            "description": "This method is used to get all values from column filter",
+            "returnType": "String[]",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "getColumnIndex",
+            "function": "int getColumnIndex(String columnName)",
+            "description": "This method is used to get column index of specified column in Pivot table.",
+            "returnType": "int",
+            "arguments": [
+                {
+                    "name": "columnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getColumnIndex",
+            "function": "int getColumnIndex(String mainColumnName, String subColumnName)",
+            "description": "This method is used to get column index of specified subcolumn in Pivot table.",
+            "returnType": "int",
+            "arguments": [
+                {
+                    "name": "mainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subColumnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getColumnIndex",
+            "function": "int getColumnIndex(String mainColumnName, String subMainColumnName, String subColumnName)",
+            "description": "This method is used to get column index of specified subcolumn in Pivot table.",
+            "returnType": "int",
+            "arguments": [
+                {
+                    "name": "mainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subMainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subColumnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getInfoMessageFromPivot",
+            "function": "String getInfoMessageFromPivot()",
+            "description": "This function is used to get the info message from pivot table.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "getPivotLayout",
+            "function": "UIWebElements.PivotLayoutConfig getPivotLayout()",
+            "description": "This method is used to access Pivot Layout Popup component methods via getter",
+            "returnType": "UIWebElements.PivotLayoutConfig",
+            "arguments": []
+        },
+        {
+            "functionName": "getRGBValuesOfIconInCell",
+            "function": "String getRGBValuesOfIconInCell(int rowIndex, int columnIndex)",
+            "description": "This method is used to get rgb values in specified cell in Pivot Table.",
+            "returnType": "String",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "getRowCount",
+            "function": "int getRowCount()",
+            "description": "This method is used to get total number of rows in Pivot Table.",
+            "returnType": "int",
+            "arguments": []
+        },
+        {
+            "functionName": "getRowIndex",
+            "function": "int getRowIndex(String[] rowCellValues)",
+            "description": "This method is used get row number for the values present in a single row specified in a table.",
+            "returnType": "int",
+            "arguments": [
+                {
+                    "name": "rowCellValues",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "getRowIndexByTitleValues",
+            "function": "int getRowIndexByTitleValues(String[] rowTitleValues)",
+            "description": "This method is used get row number for the values present in a single row specified in a table.",
+            "returnType": "int",
+            "arguments": [
+                {
+                    "name": "rowTitleValues",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "getRowIndexOfActiveRow",
+            "function": "int getRowIndexOfActiveRow()",
+            "description": "This function is used to get the row index of active row in a table.",
+            "returnType": "int",
+            "arguments": []
+        },
+        {
+            "functionName": "getTitleValueFromCell",
+            "function": "String getTitleValueFromCell(int rowIndex, int columnIndex)",
+            "description": "This method is used to get title value attribute (as is present as in DOM) from specified row and column.",
+            "returnType": "String",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "getTotalRowsDisplayedFromInfoMessage",
+            "function": "String getTotalRowsDisplayedFromInfoMessage()",
+            "description": "This method returns the Info message String which is present above pivot table that displays total number of rows in table.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "getValue",
+            "function": "String getValue(int rowIndex, int columnIndex)",
+            "description": "This method is used to get value from specified row and column in a Table.",
+            "returnType": "String",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "hideChildMembersForColumn",
+            "function": "void hideChildMembersForColumn(String parentMemberName, String[] childMembers)",
+            "description": "This method is used to hide child attribute names under a column in Pivot layout under Layout tab",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "parentMemberName",
+                    "type": "String"
+                },
+                {
+                    "name": "childMembers",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "hideChildMembersForRow",
+            "function": "void hideChildMembersForRow(String parentMemberName, String[] childMembers)",
+            "description": "This method is used to hide child attribute names under a column in Pivot layout config under Layout tab",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "parentMemberName",
+                    "type": "String"
+                },
+                {
+                    "name": "childMembers",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "hideColumns",
+            "function": "void hideColumns(String[] columns)",
+            "description": "This method is used to hide Column members of a Pivot",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columns",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "hideRows",
+            "function": "void hideRows(String[] rows)",
+            "description": "This method is used to hide Row members of a Pivot",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rows",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "initialize",
+            "function": "void initialize(WebElementObject element, O9Library o9)",
+            "description": "",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "element",
+                    "type": "WebElementObject"
+                },
+                {
+                    "name": "o9",
+                    "type": "O9Library"
+                }
+            ]
+        },
+        {
+            "functionName": "isCellEditable",
+            "function": "boolean isCellEditable(int rowIndex, int columnIndex)",
+            "description": "This method is used to check if a particular cell is editable or not",
+            "returnType": "boolean",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "navigateToMenuItem",
+            "function": "void navigateToMenuItem(int rowIndex, int columnIndex, String menuItemLabel)",
+            "description": "This method is used to navigate to Menu from Table using navigation icon",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "menuItemLabel",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "navigateToMenuItemUsingActions",
+            "function": "void navigateToMenuItemUsingActions(int rowIndex, String menuItemLabel)",
+            "description": "This method is used to navigate to Menu from Table using navigation icon",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "menuItemLabel",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectAllFromColumnsSelector",
+            "function": "void selectAllFromColumnsSelector(int columnIndex)",
+            "description": "This is method is used to select all the column values from column selector",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "selectAllMeasuresUnderDataTab",
+            "function": "void selectAllMeasuresUnderDataTab()",
+            "description": "This method is used to select all measures under data tab in pivot layout.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectCheckboxInHeader",
+            "function": "void selectCheckboxInHeader()",
+            "description": "This method is used to select the checkbox in column header in Pivot Table",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectLinkIconInActionsColumnHeader",
+            "function": "void selectLinkIconInActionsColumnHeader()",
+            "description": "This method is used to click on link icon in Actions column header in Pivot Table",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectMainColumnFilter",
+            "function": "void selectMainColumnFilter(String columnName, String value)",
+            "description": "This method is used to select value from specified column filter",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnName",
+                    "type": "String"
+                },
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectMainColumnFilters",
+            "function": "void selectMainColumnFilters(String columnName, String[] values)",
+            "description": "This function is used to select multiple values from mainColumn filter.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnName",
+                    "type": "String"
+                },
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "selectSubColumnFilter",
+            "function": "void selectSubColumnFilter(String mainColumnName, String subColumnName, String value)",
+            "description": "This method is used to select value from specified subcolumn filter under Main subColumn",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "mainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectSubColumnFilters",
+            "function": "void selectSubColumnFilters(String mainColumnName, String subColumnName, String[] values)",
+            "description": "This function is used to select multiple values from subColumn filter.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "mainColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "subColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "selectValueFromColumnsSelector",
+            "function": "void selectValueFromColumnsSelector(int columnIndex, String value)",
+            "description": "This is method is used to select column value from column selector",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectValueInDropDownCell",
+            "function": "void selectValueInDropDownCell(String value, int rowIndex, int columnIndex)",
+            "description": "This method is used to select value from cell that becomes dropdown when in edit mode",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                },
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "selectValuesInDropDownCell",
+            "function": "void selectValuesInDropDownCell(String[] values, int rowIndex, int columnIndex)",
+            "description": "This method is used to select value from cell that becomes dropdown when in edit mode",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                },
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "selectValuesInQuickToggleBar",
+            "function": "void selectValuesInQuickToggleBar(String[] values)",
+            "description": "This method is used to unselect all values and select only the passed values in the quick toggle bar",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "setPivotLayout",
+            "function": "void setPivotLayout(UIWebElements.PivotLayoutConfig layoutConfig)",
+            "description": "This method is used to set the pivot layout using the provided configuration.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "layoutConfig",
+                    "type": "UIWebElements.PivotLayoutConfig"
+                }
+            ]
+        },
+        {
+            "functionName": "showChildMembersForColumn",
+            "function": "void showChildMembersForColumn(String parentMemberName, String[] childMembers)",
+            "description": "This method is used to show child attribute names under a column in Pivot layout under Layout tab",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "parentMemberName",
+                    "type": "String"
+                },
+                {
+                    "name": "childMembers",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "showChildMembersForRow",
+            "function": "void showChildMembersForRow(String parentMemberName, String[] childMembers)",
+            "description": "This method is used to show child attribute names under a row in Pivot layout under Layout tab",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "parentMemberName",
+                    "type": "String"
+                },
+                {
+                    "name": "childMembers",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "showInfoMessageInPivot",
+            "function": "void showInfoMessageInPivot(String message)",
+            "description": "This method is used to show an information message in pivot table.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "message",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "showLinkIconInActionsColumnHeader",
+            "function": "void showLinkIconInActionsColumnHeader()",
+            "description": "This method is used to click on link icon in Actions column header in Pivot Table",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "sortColumnAscending",
+            "function": "void sortColumnAscending(int columnIndex)",
+            "description": "This method is used to sort specified column in ascending order.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "sortColumnDescending",
+            "function": "void sortColumnDescending(int columnIndex)",
+            "description": "This method is used to sort specified column in descending order.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "unselectAllFromColumnsSelector",
+            "function": "void unselectAllFromColumnsSelector(int columnIndex)",
+            "description": "This is method is used to unselect all column values from column selector",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        },
+        {
+            "functionName": "unselectValueFromColumnsSelector",
+            "function": "void unselectValueFromColumnsSelector(int columnIndex, String value)",
+            "description": "This is method is used to unselect column value from column selector",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "updateValueInCell",
+            "function": "void updateValueInCell(String value, int rowIndex, int columnIndex)",
+            "description": "This method is used to update the value in specified editable cell in Pivot Table.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                },
+                {
+                    "name": "rowIndex",
+                    "type": "int"
+                },
+                {
+                    "name": "columnIndex",
+                    "type": "int"
+                }
+            ]
+        }
+    ],
+    "actionbutton": [
+        {
+            "functionName": "click",
+            "function": "void click()",
+            "description": "This method clicks on action button",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickDropDown",
+            "function": "void clickDropDown()",
+            "description": "This method is used to click on dropdown besides an action button.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "getToolTip",
+            "function": "String getToolTip()",
+            "description": "This method returns tooltip string of action button",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "verifyDoesNotExist",
+            "function": "void verifyDoesNotExist()",
+            "description": "This method is used to verify the action button doesn't exist",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "verifyExist",
+            "function": "void verifyExist()",
+            "description": "This method is used to verify the action button exists",
+            "returnType": "void",
+            "arguments": []
+        }
+    ],
+    "chart": [
+        {
+            "functionName": "disableMeasureGroups",
+            "function": "void disableMeasureGroups(String... measureGroups)",
+            "description": "This method will disable the measures if not disabled. The disabled measure values will not display in chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureGroups",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "enableGrainInLineChart",
+            "function": "void enableGrainInLineChart(String... measureGroups)",
+            "description": "This method will enable the measure grains if not enabled for its value to be displayed in chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureGroups",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "enableMeasureGroups",
+            "function": "void enableMeasureGroups(String... measureGroups)",
+            "description": "This method will enable the measures if not enabled for its value to be displayed in chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureGroups",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "expandChart",
+            "function": "void expandChart()",
+            "description": "This method is used to expand the chart.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "getAllValuesFromChart",
+            "function": "BigDecimal[] getAllValuesFromChart(String legendName)",
+            "description": "This method is used to get all the values for a legend item in a Chart.",
+            "returnType": "BigDecimal[]",
+            "arguments": [
+                {
+                    "name": "legendName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getCurrentPeriod",
+            "function": "String getCurrentPeriod()",
+            "description": "This method returns value of current period on x-axis in chart.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "getTotalNumberofXAxisValue",
+            "function": "int getTotalNumberofXAxisValue()",
+            "description": "This method returns the total number of X-Axis value present in the chart.",
+            "returnType": "int",
+            "arguments": []
+        },
+        {
+            "functionName": "getValueFromChart",
+            "function": "BigDecimal getValueFromChart(String legendNames, String dataIndexes)",
+            "description": "This method is used to get value from Chart.",
+            "returnType": "BigDecimal",
+            "arguments": [
+                {
+                    "name": "legendNames",
+                    "type": "String"
+                },
+                {
+                    "name": "dataIndexes",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectCumulative",
+            "function": "void selectCumulative()",
+            "description": "This method checks the Cumulative checkbox in header section if it's not checked.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectXAxisController",
+            "function": "void selectXAxisController(String xAxisController)",
+            "description": "This method will select the value of X-Axis controller from header section of chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "xAxisController",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectXAxisValue",
+            "function": "void selectXAxisValue(String xAxisEntity)",
+            "description": "This method clicks on value or index displayed on X-Axis.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "xAxisEntity",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "validateDataDisplayedInChart",
+            "function": "void validateDataDisplayedInChart()",
+            "description": "This method is used to validate the Data is populated in the chart or not.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "validateFutureForecastValueIsDisplayed",
+            "function": "void validateFutureForecastValueIsDisplayed(String... legendNames)",
+            "description": "This method is used to validate if future forecast value is displaying for a legend item in chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "legendNames",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "validateValueFromChart",
+            "function": "void validateValueFromChart(String legendNames, String dataIndexes, String expectedValues)",
+            "description": "This method is to validate value of legend items at expected index on X-Axis.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "legendNames",
+                    "type": "String"
+                },
+                {
+                    "name": "dataIndexes",
+                    "type": "String"
+                },
+                {
+                    "name": "expectedValues",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyDipExistsInChart",
+            "function": "void verifyDipExistsInChart(String minThresholdValue)",
+            "description": "This method validates if Dip exists in Chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "minThresholdValue",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyGrainIsPresentInLineChart",
+            "function": "void verifyGrainIsPresentInLineChart(String... measureGroups)",
+            "description": "This method validates if measure grains is/are present in UI for chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureGroups",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "verifyGraphColor",
+            "function": "void verifyGraphColor(String legendNames, String colors)",
+            "description": "This method is used to validate color of legend items in Chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "legendNames",
+                    "type": "String"
+                },
+                {
+                    "name": "colors",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyMeasureIsPresent",
+            "function": "void verifyMeasureIsPresent(String... measureGroups)",
+            "description": "This method validates if measure is/are present in UI for chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureGroups",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "verifyMeasuresHaveValue",
+            "function": "void verifyMeasuresHaveValue(String... measureNames)",
+            "description": "This method will validate if measures have value in it.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureNames",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "verifyMembersDisplayedOnXAxis",
+            "function": "void verifyMembersDisplayedOnXAxis(String... allMemberNamesOnXAxis)",
+            "description": "This method validates if members are displayed on x-axis of chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "allMemberNamesOnXAxis",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "verifyMemberStacksPresent",
+            "function": "void verifyMemberStacksPresent(String... memberStacksGroup)",
+            "description": "This method validates if member stack is/are present in UI for chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "memberStacksGroup",
+                    "type": "String..."
+                }
+            ]
+        },
+        {
+            "functionName": "verifySelectedXAxisControllerValue",
+            "function": "void verifySelectedXAxisControllerValue(String xAxisControllers)",
+            "description": "This method will validate if expected x-axis controller is selected.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "xAxisControllers",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifySpikeExistsInChart",
+            "function": "void verifySpikeExistsInChart(String maxThresholdValue)",
+            "description": "This method validates if Spike exists in Chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "maxThresholdValue",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyXAxisControllersDisplayed",
+            "function": "void verifyXAxisControllersDisplayed(String... xAxisControllers)",
+            "description": "This method will validate if expected x-axis controllers are displayed for a chart.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "xAxisControllers",
+                    "type": "String..."
+                }
+            ]
+        }
+    ],
+    "checkboxcomponent": [
+        {
+            "functionName": "isSelected",
+            "function": "boolean isSelected()",
+            "description": "This method is used to get the current status of the checkbox.",
+            "returnType": "boolean",
+            "arguments": []
+        },
+        {
+            "functionName": "select",
+            "function": "void select()",
+            "description": "This method is used to select the checkbox if not selected.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "unSelect",
+            "function": "void unSelect()",
+            "description": "This method is used to unselect the checkbox if it is selected.",
+            "returnType": "void",
+            "arguments": []
+        }
+    ],
+    "erdiagramcomponent": [
+        {
+            "functionName": "validateKeySymbolForColumns",
+            "function": "void validateKeySymbolForColumns(String tableName, String[] keyColumnNames)",
+            "description": "This method is used to validate whether the key symbol is present or not for the key columns.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "tableName",
+                    "type": "String"
+                },
+                {
+                    "name": "keyColumnNames",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "validateMappingBetweenSourceAndTarget",
+            "function": "void validateMappingBetweenSourceAndTarget(String sourceTableName, String sourceColumnName, String targetTableName, String targetColumnName)",
+            "description": "This method is used to check the column mappings between source and target tables.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "sourceTableName",
+                    "type": "String"
+                },
+                {
+                    "name": "sourceColumnName",
+                    "type": "String"
+                },
+                {
+                    "name": "targetTableName",
+                    "type": "String"
+                },
+                {
+                    "name": "targetColumnName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyWidgetLoaded",
+            "function": "void verifyWidgetLoaded()",
+            "description": "This function is used to validate if ER Diagram component loads properly.",
+            "returnType": "void",
+            "arguments": []
+        }
+    ],
+    "favoritecomponent": [
+        {
+            "functionName": "clickItemInFavoritesMenuList",
+            "function": "void clickItemInFavoritesMenuList(String strMenuItem)",
+            "description": "This method is used to click on expected Menu option under favorite component.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "strMenuItem",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "createFavorite",
+            "function": "void createFavorite(String favName, String favDesc)",
+            "description": "This method is used to create a new favorite.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favName",
+                    "type": "String"
+                },
+                {
+                    "name": "favDesc",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "deleteFavorite",
+            "function": "void deleteFavorite(String favoriteName)",
+            "description": "This method is used to delete a Favorite.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "editFavorite",
+            "function": "void editFavorite(String favoriteName, String newName, String newDescription, boolean digest)",
+            "description": "This method is used to edit an existing Favorite via Manage Favorite window.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                },
+                {
+                    "name": "newName",
+                    "type": "String"
+                },
+                {
+                    "name": "newDescription",
+                    "type": "String"
+                },
+                {
+                    "name": "digest",
+                    "type": "boolean"
+                }
+            ]
+        },
+        {
+            "functionName": "openFavorite",
+            "function": "void openFavorite(String favoriteName)",
+            "description": "This method is used to open an expected favorite.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "removeUsersFromSuggestion",
+            "function": "void removeUsersFromSuggestion(String[] userName, String[] userMail)",
+            "description": "This method is used to remove Shared users from favorite.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "userName",
+                    "type": "String[]"
+                },
+                {
+                    "name": "userMail",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "saveAndShareFavorite",
+            "function": "void saveAndShareFavorite(String favoriteName, String favoriteDescription, String[] userName, String[] userMail)",
+            "description": "This method is used to save and share a favorite.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                },
+                {
+                    "name": "favoriteDescription",
+                    "type": "String"
+                },
+                {
+                    "name": "userName",
+                    "type": "String[]"
+                },
+                {
+                    "name": "userMail",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "saveAsFactorySetting",
+            "function": "void saveAsFactorySetting()",
+            "description": "This method will Save current view as Factory Setting and consists of 3 steps as below for end to end functionality.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "setFavoriteAsDefault",
+            "function": "void setFavoriteAsDefault(String favoriteName)",
+            "description": "This method is used to set a favorite as default.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "shareExistingFavorite",
+            "function": "void shareExistingFavorite(String favoriteName, String[] userName, String[] userMail)",
+            "description": "This method is used to share a favorite with users.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "favoriteName",
+                    "type": "String"
+                },
+                {
+                    "name": "userName",
+                    "type": "String[]"
+                },
+                {
+                    "name": "userMail",
+                    "type": "String[]"
+                }
+            ]
+        }
+    ],
+    "formcomponent": [
+        {
+            "functionName": "click",
+            "function": "void click(String buttonText)",
+            "description": "This method is used to click on the button in the form.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "buttonText",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "clickCancel",
+            "function": "void clickCancel()",
+            "description": "This method is to click on Download button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickClose",
+            "function": "void clickClose()",
+            "description": "This method is to click on close button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickDownload",
+            "function": "void clickDownload()",
+            "description": "This method is to click on Download button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickNo",
+            "function": "void clickNo()",
+            "description": "This method is to click on No button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickReset",
+            "function": "void clickReset()",
+            "description": "This method is to click on reset button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickSubmit",
+            "function": "void clickSubmit()",
+            "description": "This method is to click on submit button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "clickYes",
+            "function": "void clickYes()",
+            "description": "This method is to click on Yes button in the Form popup.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "getErrorMessage",
+            "function": "String getErrorMessage()",
+            "description": "This method is to get the error message displayed in the form.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "getInfoFromInformationIcon",
+            "function": "String getInfoFromInformationIcon()",
+            "description": "This method is to get Information from Form popup.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "getSubmitMessage",
+            "function": "String getSubmitMessage()",
+            "description": "This method is to get Message from Form popup.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "validateFormMessage",
+            "function": "void validateFormMessage(String formMessage)",
+            "description": "This method is to validate the message displayed in the form.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "formMessage",
+                    "type": "String"
+                }
+            ]
+        }
+    ],
+    "inputTextcomponent": [
+        {
+            "functionName": "click",
+            "function": "void click()",
+            "description": "This method clicks in textbox.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "enterValue",
+            "function": "void enterValue(String value)",
+            "description": "This method is used to enter Value in a textbox or dynamic textbox.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getValue",
+            "function": "String getValue()",
+            "description": "This method is used to get value from textbox.",
+            "returnType": "String",
+            "arguments": []
+        },
+        {
+            "functionName": "isEditable",
+            "function": "boolean isEditable()",
+            "description": "This method is to verify the Input text component is Editable.",
+            "returnType": "boolean",
+            "arguments": []
+        }
+    ],
+    "kpicomponent": [
+        {
+            "functionName": "clickOnMeasure",
+            "function": "void clickOnMeasure(String measure)",
+            "description": "This method is used to click on KPI measure name for navigation.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measure",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "getValue",
+            "function": "String getValue(String measureName)",
+            "description": "This method is used to get the value from measure in the UI.",
+            "returnType": "String",
+            "arguments": [
+                {
+                    "name": "measureName",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "validateValueEquals",
+            "function": "void validateValueEquals(String measureName, String value)",
+            "description": "This method is used to validate the value of primary measure or secondary measure.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "measureName",
+                    "type": "String"
+                },
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        }
+    ],
+    "picklistdropdown": [
+        {
+            "functionName": "isValuePresent",
+            "function": "boolean isValuePresent(String value)",
+            "description": "This method is used to verify if specified value exists under Picklist dropdown.",
+            "returnType": "boolean",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "removeDefaultValueForSingleSelection",
+            "function": "void removeDefaultValueForSingleSelection()",
+            "description": "This method is used to remove all default selections in a single select picklist dropdown; especially in cases where there is no selectAll checkbox.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "searchAndSelectValue",
+            "function": "void searchAndSelectValue(String value)",
+            "description": "This method is used to search and select the specified value from PickListDropDown.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "selectAll",
+            "function": "void selectAll()",
+            "description": "This method is used to select all the values from the picklist dropdown when select all checkbox exists.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectAnyValueExceptPassedValues",
+            "function": "void selectAnyValueExceptPassedValues(String[] values)",
+            "description": "This method is used to select one value apart from an array of values which the user has passed from a picklistDropdown.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "selectFirstValue",
+            "function": "void selectFirstValue()",
+            "description": "This method is used to select the first value in the picklist dropdown.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "selectValues",
+            "function": "void selectValues(String[] values)",
+            "description": "This method is used to select multiple values from a picklist dropdown (any previous selection will be unselected before selecting the required values).",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "unSelectAll",
+            "function": "void unSelectAll()",
+            "description": "This method is used to unselect all the values from the picklist dropdown when select all checkbox exists.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "validateErrorMessage",
+            "function": "void validateErrorMessage(String errorMessage)",
+            "description": "This method is used to verify if the error message from picklist dropdown in UI matches with the user-given error message.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "errorMessage",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyDefaultValue",
+            "function": "void verifyDefaultValue(String value)",
+            "description": "This method is used to validate default value of a picklist.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "value",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyNoValueSelected",
+            "function": "void verifyNoValueSelected()",
+            "description": "This method is used to verify that the picklist dropdown has no default selection.",
+            "returnType": "void",
+            "arguments": []
+        },
+        {
+            "functionName": "verifySelectedValues",
+            "function": "void verifySelectedValues(String[] values)",
+            "description": "This method is used to verify that only the user-passed values are selected by default in a picklist dropdown.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        },
+        {
+            "functionName": "verifyValues",
+            "function": "void verifyValues(String[] values)",
+            "description": "This method is used to validate default value of a picklist.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        }
+    ],
+    "selectcontainer": [
+        {
+            "functionName": "selectValues",
+            "function": "void selectValues(String[] values, String levelAttribute)",
+            "description": "This method is used to select the values in the container.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                },
+                {
+                    "name": "levelAttribute",
+                    "type": "String"
+                }
+            ]
+        },
+        {
+            "functionName": "verifySelectedValuesInContainer",
+            "function": "void verifySelectedValuesInContainer(String[] values)",
+            "description": "This method is used to validate if the given values are selected in the container or not.",
+            "returnType": "void",
+            "arguments": [
+                {
+                    "name": "values",
+                    "type": "String[]"
+                }
+            ]
+        }
+    ]
+}
